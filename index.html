@@ -441,9 +441,10 @@
     <section id="news" aria-labelledby="news-h">
       <div class="sec-head"><h2 id="news-h">News</h2></div>
       <ul class="news">
+        <li><span class="when">Dec '26</span><span>🎤 Presenting MedFactIndia at <a href="#c2">PACLIC 40</a> in Taiwan, December 10–12.</span></li>
+        <li><span class="when">2026</span><span>📝 New paper under review at <a href="#u4">IEEE Access</a> on how fact verifiers fail when LLM-fabricated passages enter their evidence.</span></li>
         <li><span class="when">Nov '26</span><span>📚 Launched <a href="#best-nlp-papers">Best Papers in NLP</a>, an open reading list of 84 award-winning papers from ACL, EMNLP, NAACL, EACL and COLING (2022–2025). Each award is checked against the conference's official announcement.</span></li>
         <li><span class="when">Nov '26</span><span>🚀 Released <a href="#icwsm-datahub">ICWSM-DataHub</a>, an open catalog of all 124 ICWSM Dataset Track papers that checks whether each dataset can still be used.</span></li>
-        <li><span class="when">Dec '26</span><span>🎤 Presenting MedFactIndia at <a href="#c2">PACLIC 40</a> in Taiwan, December 10–12.</span></li>
         <li><span class="when">2026</span><span>🎉 Dual-path verification paper accepted in the <a href="#j2">Journal of King Saud University – Computer and Information Sciences</a>.</span></li>
         <li><span class="when">2026</span><span>📄 Three shared-task system papers published at <a href="#s3">DravidianLangTech @ ACL 2026</a>.</span></li>
         <li><span class="when">Feb '26</span><span>🗣️ Invited talk on data-centric misinformation detection, Ph.D. Scholar Webinar Series, Amrita Vishwa Vidyapeetham.</span></li>
@@ -459,7 +460,7 @@
         <p>I study how language technology serves, misinforms and represents people who speak low-resource languages, starting with Tamil. Each dataset I build begins where experts have already made a judgement: professional fact-checkers, physicians, a public examination board and the courts. I take it through sourcing, annotation, quality control and expert validation, generate synthetic data where real data is scarce, and then use it to test how AI behaves across languages.</p>
       </div>
       <ul class="areas">
-        <li><strong>Misinformation on social media</strong><p>Text, image and speech datasets built from Tamil fact-checks, and an explainable verifier that grounds its Tamil explanations in retrieved evidence. This is the focus of my Ph.D.</p></li>
+        <li><strong>Misinformation on social media</strong><p>Text, image and speech datasets built from Tamil fact-checks, and an explainable verifier that grounds its Tamil explanations in retrieved evidence. This is the focus of my Ph.D. Related work tests how fact verifiers hold up when LLM-fabricated passages enter their evidence.</p></li>
         <li><strong>Health misinformation</strong><p>Severity grading, a new claim-verification task, for India-specific health claims checked by physician-reviewed fact-checkers.</p></li>
         <li><strong>LLMs across languages</strong><p>Paired English–Tamil and English–Hindi–Tamil audits of what LLMs know, and which political stances they take, depending on the language of the prompt.</p></li>
         <li><strong>AI and institutions</strong><p>A bilingual corpus of district-court records that tests whether LLM-written summaries can be trusted as research data.</p></li>
@@ -584,6 +585,18 @@
             <dt>Paper</dt><dd><a href="#u3">U3</a></dd>
           </dl>
         </article>
+
+        <article class="card" data-tags="misinfo audit">
+          <div class="card-top"><span class="pill">Under review</span><span class="pill">Misinformation</span><span class="pill">LLM audit</span></div>
+          <h3>Evidence contamination audit</h3>
+          <p>A controlled protocol that injects LLM-fabricated passages into fact-checking evidence at sixteen contamination rates, with a truncation-matched control that separates displaced genuine evidence from the effect of reading fabricated text.</p>
+          <p class="finding">A fine-tuned verifier does worse than reading no evidence once 31.7% of its evidence is fabricated. Accuracy falls from 72.8% to 38.4% while mean confidence stays near 87%.</p>
+          <dl class="facts">
+            <dt>Size</dt><dd>250 AVeriTeC claims, replicated on VitaminC and SciFact</dd>
+            <dt>Generators</dt><dd>Three LLM families</dd>
+            <dt>Paper</dt><dd><a href="#u4">U4</a></dd>
+          </dl>
+        </article>
       </div>
     </section>
 
@@ -641,6 +654,12 @@
           <a class="title" href="https://doi.org/10.1007/978-3-032-05855-3_13">TamilFacts: A Comprehensive Multimodal Dataset of Fact-Checked Social Media Content in Tamil Language</a>
           <span class="authors"><span class="me">Meclin A. Francis</span>, Ayswarya R. Kurup, B. Premjith, Bharathi Raja Chakravarthi and Saranya Rajiakodi</span>
           <div class="badges"><span class="badge venue">SPELLL 2024</span><span class="badge">2025</span><span class="badge">Springer, pp. 165–178</span><a href="https://doi.org/10.1007/978-3-032-05855-3_13">DOI</a></div>
+        </div></li>
+
+        <li id="u4" data-tags="review"><span class="tag">U4</span><div>
+          <span class="title">An Empirical Analysis of Automated Fact Verification under Evidence Contamination by Large Language Models</span>
+          <span class="authors">Sachin R, <span class="me">Meclin A. Francis</span> and Ayswarya R. Kurup</span>
+          <div class="badges"><span class="badge venue">IEEE Access</span><span class="badge">Under review</span></div>
         </div></li>
 
         <li id="u3" data-tags="review"><span class="tag">U3</span><div>
@@ -714,7 +733,7 @@
 
   <footer>
     <span>© 2026 Meclin A. Francis, Coimbatore, India</span>
-    <span>Last updated November 2026</span>
+    <span>Last updated December 2026</span>
   </footer>
 </div>
 
